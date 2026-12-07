@@ -1,0 +1,10 @@
+{
+  "date": "07 December 2026",
+  "timestampNyc": "07 December 2026 15:56:20",
+  "lockStatus": "LOCKED_7_CALENDAR_DAYS",
+  "publicRevealDate": "14 December 2026",
+  "sha256": "f06e81dea0ac34e6c124485c9fdc3e205e98545c95967d281384f3babc419675",
+  "prevHash": "9c5d4a1c631af46b35a0aaae7c13131d97fdb1484a7ac29ed6494e71ec552f9b",
+  "hashFormat": "sha256(prevHash|date|timestampNyc|mnq|mgc|vxm|bottlenecks|salt)",
+  "verificationNote": "Public plaintext signals are locked for 7 calendar days. On 14 December 2026, plaintext fields (mnq, mgc, vxm, bottlenecks, salt) are automatically revealed to verify sha256(prevHash|date|timestampNyc|mnq|mgc|vxm|bottlenecks|salt) against this 15:57 NYC Git commit."
+}
